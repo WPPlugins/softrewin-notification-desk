@@ -1,0 +1,21 @@
+<?php
+
+declare (strict_types=1);
+namespace SoftrewinNotificationDeskVendor\Jose\Component\Console;
+
+use Override;
+use SoftrewinNotificationDeskVendor\Symfony\Component\Console\Attribute\AsCommand;
+use SoftrewinNotificationDeskVendor\Symfony\Component\Console\Input\InputInterface;
+use SoftrewinNotificationDeskVendor\Symfony\Component\Console\Output\OutputInterface;
+#[AsCommand(name: 'key:generate:none', description: 'Generate a none key (JWK format). This key type is only supposed to be used with the "none" algorithm.')]
+final class NoneKeyGeneratorCommand extends GeneratorCommand
+{
+    #[Override]
+    protected function execute(InputInterface $input, OutputInterface $output): int
+    {
+        $args = $this->getOptions($input);
+        $jwk = $this->getJwkFactory()->none($args);
+        $this->prepareJsonOutput($input, $output, $jwk);
+        return self::SUCCESS;
+    }
+}

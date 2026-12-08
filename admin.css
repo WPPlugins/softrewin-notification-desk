@@ -1,0 +1,262 @@
+.softrewin-email-settings {
+	max-width: 880px;
+}
+
+.softrewin-email-settings .softrewin-email-intro {
+	color: #50575e;
+	font-size: 14px;
+	margin: 6px 0 22px;
+}
+
+.softrewin-email-settings .softrewin-email-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	margin: 0 0 16px;
+	overflow: hidden;
+}
+
+.softrewin-email-settings .softrewin-email-card h2 {
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+	font-size: 15px;
+	margin: 0;
+	padding: 13px 20px;
+}
+
+.softrewin-email-settings .softrewin-email-row {
+	align-items: center;
+	display: grid;
+	gap: 10px 24px;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 240px);
+	padding: 14px 20px;
+}
+
+.softrewin-email-settings .softrewin-email-row + .softrewin-email-row {
+	border-top: 1px solid #f0f0f1;
+}
+
+.softrewin-email-settings label {
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.softrewin-email-settings .description {
+	color: #50575e;
+	font-style: normal;
+	margin: 4px 0 0;
+}
+
+.softrewin-email-settings select {
+	max-width: 100%;
+	width: 100%;
+}
+
+.softrewin-email-settings .softrewin-email-note {
+	background: #f6f7f7;
+	border-top: 1px solid #dcdcde;
+	color: #50575e;
+	margin: 0;
+	padding: 10px 20px;
+}
+
+.softrewin-email-settings .softrewin-email-footer {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	margin: 20px 0;
+}
+
+.softrewin-email-settings .softrewin-email-footer p {
+	color: #50575e;
+	flex: 1 1 300px;
+	margin: 0;
+}
+
+@media (max-width: 700px) {
+	.softrewin-email-settings .softrewin-email-row {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.softrewin-email-settings .softrewin-email-tools {
+	padding: 14px 20px;
+}
+
+.softrewin-email-settings .softrewin-email-tools p {
+	color: #50575e;
+	margin: 0 0 12px;
+}
+
+.softrewin-email-settings .softrewin-email-transfer {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.softrewin-email-settings .softrewin-email-transfer input[type="file"] {
+	max-width: 100%;
+}
+
+.softrewin-email-settings [hidden] {
+	display: none !important;
+}
+
+.softrewin-email-settings {
+	max-width: 960px;
+}
+
+.softrewin-email-settings .softrewin-email-header {
+	align-items: center;
+	background: #142942;
+	border: 1px solid #142942;
+	border-radius: 12px;
+	box-sizing: border-box;
+	color: #fff;
+	display: flex;
+	gap: 20px;
+	justify-content: space-between;
+	margin: 18px 0 16px;
+	padding: 26px 28px;
+}
+
+.softrewin-email-settings .softrewin-email-header h1 {
+	color: #fff;
+	font-size: clamp(24px, 3vw, 34px);
+	font-weight: 650;
+	line-height: 1.15;
+	padding: 0;
+}
+
+.softrewin-email-settings .softrewin-email-header .softrewin-email-intro {
+	color: #dbe7f4;
+	margin: 8px 0 0;
+	max-width: 52ch;
+}
+
+.softrewin-email-settings .softrewin-email-header-icon {
+	border: 1px solid #52738f;
+	border-radius: 13px;
+	flex: none;
+	height: 56px;
+	width: 56px;
+}
+
+.softrewin-email-settings .softrewin-email-tabs {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 0 0 16px;
+	padding: 5px;
+}
+
+.softrewin-email-settings [role="tab"] {
+	align-items: center;
+	background: #fff;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	color: #2c3338;
+	cursor: pointer;
+	display: inline-flex;
+	flex: 1 1 auto;
+	font: inherit;
+	font-weight: 600;
+	gap: 7px;
+	justify-content: center;
+	min-height: 44px;
+	padding: 8px 12px;
+}
+
+.softrewin-email-settings [role="tab"]:hover {
+	background: #f0f6fc;
+}
+
+.softrewin-email-settings [role="tab"][aria-selected="true"] {
+	background: #e8f2fb;
+	border-color: #92b9da;
+	color: #12466e;
+}
+
+.softrewin-email-settings [role="tab"]:focus-visible,
+.softrewin-email-settings [role="tabpanel"]:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+	.softrewin-email-settings .softrewin-email-header {
+		padding: 20px;
+	}
+
+	.softrewin-email-settings .softrewin-email-header-icon {
+		display: none;
+	}
+
+	.softrewin-email-settings [role="tab"] {
+		flex-basis: 45%;
+	}
+}
+
+.softrewin-email-settings .softrewin-push-controls {
+	display: grid;
+	gap: 15px;
+	margin: 16px 0 10px;
+}
+
+.softrewin-email-settings .softrewin-push-device,
+.softrewin-email-settings .softrewin-push-delivery {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.softrewin-email-settings .softrewin-push select {
+	width: auto;
+}
+
+.softrewin-email-settings .softrewin-push-help {
+	background: #f0f6fc;
+	border-inline-start: 3px solid #2271b1;
+	padding: 10px 12px;
+}
+
+.softrewin-email-settings .softrewin-push-status {
+	color: #1d2327;
+	font-weight: 600;
+	margin-top: 14px;
+}
+
+.softrewin-email-settings .softrewin-push-devices li {
+	align-items: center;
+	display: flex;
+	gap: 10px;
+}
+
+.softrewin-email-settings .softrewin-push-icon {
+	border-block-start: 1px solid #dcdcde;
+	padding: 16px 20px;
+}
+
+.softrewin-email-settings .softrewin-push-icon h3 {
+	margin: 0 0 8px;
+}
+
+.softrewin-email-settings .softrewin-push-icon-form,
+.softrewin-email-settings .softrewin-push-icon-buttons {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.softrewin-email-settings .softrewin-push-icon-form img {
+	border-radius: 12px;
+	object-fit: cover;
+}
